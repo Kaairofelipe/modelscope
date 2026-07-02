@@ -1,5 +1,5 @@
 dashscope
-gradio==3.39.0
+gradio==6.15.0
 pillow
 sympy
 zhipuai

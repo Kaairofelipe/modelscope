@@ -1,5 +1,5 @@
 decord
-diffusers==0.35.2
+diffusers==0.38.0
 evalscope>=1.0.0
 evalscope[opencompass]
 evalscope[vlmeval]

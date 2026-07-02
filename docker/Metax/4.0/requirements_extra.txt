@@ -1,4 +1,4 @@
-diffusers==0.35.2
+diffusers==0.38.0
 evalscope
 librosa
 mpi4py
